@@ -1,0 +1,5 @@
+{
+  "name": "AI Sketch Renderer",
+  "description": "Upload a sketch and transform it into various architectural rendering styles using AI. Choose from wireframe, flat color, textured, grayscale, photorealistic, and more to visualize your designs.",
+  "requestFramePermissions": []
+}
